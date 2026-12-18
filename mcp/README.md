@@ -1,4 +1,6 @@
 # softbot-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-softbot-studio-softbot-agents-accee77b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-softbot-studio-softbot-agents-accee77b)
+
 
 MCP server for [Softbot Studio](https://softbot-studio.pages.dev/) pay-per-call agent tools. Each call is paid with **USDC on Solana mainnet** through x402, straight from your own wallet. There are no accounts or API keys, and failed calls are free.
 
